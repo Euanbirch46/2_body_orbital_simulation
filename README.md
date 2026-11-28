@@ -2,7 +2,7 @@
 
 A Python simulation of two bodies orbiting each other under Newtonian gravity.
 
-![Orbit plot](orbit.png)
+![Orbit plot](orbit.gif)
 
 ## What it does
 
